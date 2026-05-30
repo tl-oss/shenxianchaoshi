@@ -1,0 +1,261 @@
+2026-05-26 22:44:49 - app - INFO - Logging configured, level: DEBUG
+2026-05-26 22:44:53 - app - WARNING - Redis connection failed: Timeout reading from socket
+2026-05-26 22:52:30 - app - INFO - Logging configured, level: DEBUG
+2026-05-26 22:52:33 - app - INFO - Redis connected successfully
+2026-05-26 22:59:24 - app - INFO - Logging configured, level: DEBUG
+2026-05-26 22:59:26 - app - INFO - Redis connected successfully
+2026-05-26 23:01:18 - app - INFO - Logging configured, level: DEBUG
+2026-05-26 23:01:20 - app - INFO - Redis connected successfully
+2026-05-26 23:01:21 - app - INFO - API v1 blueprints registered
+2026-05-26 23:01:21 - app - INFO - Swagger UI available at /api/docs
+2026-05-27 07:57:39 - app - INFO - Logging configured, level: DEBUG
+2026-05-27 07:57:41 - app - INFO - Redis connected successfully
+2026-05-27 08:01:02 - app - INFO - Logging configured, level: DEBUG
+2026-05-27 08:01:04 - app - INFO - Redis connected successfully
+2026-05-27 08:01:04 - app - INFO - API v1 blueprints registered
+2026-05-27 08:01:05 - app - INFO - Swagger UI available at /api/docs
+2026-05-27 08:01:06 - app - INFO - Database fresh_market created and tables initialized
+2026-05-27 08:01:07 - app - INFO - Logging configured, level: DEBUG
+2026-05-27 08:01:09 - app - INFO - Redis connected successfully
+2026-05-27 08:01:09 - app - INFO - API v1 blueprints registered
+2026-05-27 08:01:09 - app - INFO - Swagger UI available at /api/docs
+2026-05-27 08:01:09 - app - INFO - Database tables initialized
+2026-05-30 10:07:15 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 10:07:18 - app - INFO - Redis connected successfully
+2026-05-30 10:07:19 - app - INFO - API v1 blueprints registered
+2026-05-30 10:07:19 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 10:07:20 - app - INFO - Database tables initialized
+2026-05-30 10:07:21 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 10:07:23 - app - INFO - Redis connected successfully
+2026-05-30 10:07:23 - app - INFO - API v1 blueprints registered
+2026-05-30 10:07:23 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 10:07:23 - app - INFO - Database tables initialized
+2026-05-30 10:38:11 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 10:38:13 - app - INFO - Redis connected successfully
+2026-05-30 10:38:14 - app - INFO - API v1 blueprints registered
+2026-05-30 10:38:14 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 10:38:14 - app - INFO - Database tables initialized
+2026-05-30 10:38:15 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 10:38:17 - app - INFO - Redis connected successfully
+2026-05-30 10:38:17 - app - INFO - API v1 blueprints registered
+2026-05-30 10:38:17 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 10:38:17 - app - INFO - Database tables initialized
+2026-05-30 12:07:08 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:09 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:10 - app - INFO - Redis connected successfully
+2026-05-30 12:07:10 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:10 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:10 - app - INFO - Database tables initialized
+2026-05-30 12:07:12 - app - INFO - Redis connected successfully
+2026-05-30 12:07:12 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:12 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:12 - app - INFO - Database tables initialized
+2026-05-30 12:07:12 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:14 - app - INFO - Redis connected successfully
+2026-05-30 12:07:15 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:15 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:15 - app - INFO - Database tables initialized
+2026-05-30 12:07:29 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:30 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:30 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:32 - app - INFO - Redis connected successfully
+2026-05-30 12:07:32 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:32 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:32 - app - INFO - Redis connected successfully
+2026-05-30 12:07:32 - app - INFO - Database tables initialized
+2026-05-30 12:07:32 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:32 - app - INFO - Redis connected successfully
+2026-05-30 12:07:32 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:32 - app - INFO - Database tables initialized
+2026-05-30 12:07:32 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:32 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:32 - app - INFO - Database tables initialized
+2026-05-30 12:07:43 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:43 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:43 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:45 - app - INFO - Redis connected successfully
+2026-05-30 12:07:45 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:45 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:45 - app - INFO - Redis connected successfully
+2026-05-30 12:07:45 - app - INFO - Database tables initialized
+2026-05-30 12:07:45 - app - INFO - Redis connected successfully
+2026-05-30 12:07:45 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:45 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:45 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:45 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:45 - app - INFO - Database tables initialized
+2026-05-30 12:07:45 - app - INFO - Database tables initialized
+2026-05-30 12:07:52 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:53 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:53 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:07:54 - app - INFO - Redis connected successfully
+2026-05-30 12:07:54 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:54 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:55 - app - INFO - Database tables initialized
+2026-05-30 12:07:55 - app - INFO - Redis connected successfully
+2026-05-30 12:07:55 - app - INFO - Redis connected successfully
+2026-05-30 12:07:55 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:55 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:55 - app - INFO - API v1 blueprints registered
+2026-05-30 12:07:55 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:07:55 - app - INFO - Database tables initialized
+2026-05-30 12:07:55 - app - INFO - Database tables initialized
+2026-05-30 12:08:15 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:16 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:16 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:18 - app - INFO - Redis connected successfully
+2026-05-30 12:08:18 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:18 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:18 - app - INFO - Redis connected successfully
+2026-05-30 12:08:18 - app - INFO - Database tables initialized
+2026-05-30 12:08:18 - app - INFO - Redis connected successfully
+2026-05-30 12:08:18 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:18 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:18 - app - INFO - Database tables initialized
+2026-05-30 12:08:18 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:18 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:18 - app - INFO - Database tables initialized
+2026-05-30 12:08:44 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:45 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:45 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:08:47 - app - INFO - Redis connected successfully
+2026-05-30 12:08:47 - app - INFO - Redis connected successfully
+2026-05-30 12:08:47 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:47 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:47 - app - INFO - Redis connected successfully
+2026-05-30 12:08:47 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:47 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:47 - app - INFO - Database tables initialized
+2026-05-30 12:08:47 - app - INFO - API v1 blueprints registered
+2026-05-30 12:08:47 - app - INFO - Database tables initialized
+2026-05-30 12:08:47 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:08:47 - app - INFO - Database tables initialized
+2026-05-30 12:10:36 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:10:36 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:10:36 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:10:38 - app - INFO - Redis connected successfully
+2026-05-30 12:10:38 - app - INFO - Redis connected successfully
+2026-05-30 12:10:38 - app - INFO - API v1 blueprints registered
+2026-05-30 12:10:38 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:10:38 - app - INFO - Redis connected successfully
+2026-05-30 12:10:38 - app - INFO - API v1 blueprints registered
+2026-05-30 12:10:38 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:10:39 - app - INFO - API v1 blueprints registered
+2026-05-30 12:10:39 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:10:39 - app - INFO - Database tables initialized
+2026-05-30 12:10:39 - app - INFO - Database tables initialized
+2026-05-30 12:10:39 - app - INFO - Database tables initialized
+2026-05-30 12:11:22 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:11:23 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:11:23 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:11:25 - app - INFO - Redis connected successfully
+2026-05-30 12:11:25 - app - INFO - Redis connected successfully
+2026-05-30 12:11:25 - app - INFO - API v1 blueprints registered
+2026-05-30 12:11:25 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:11:25 - app - INFO - Database tables initialized
+2026-05-30 12:11:25 - app - INFO - API v1 blueprints registered
+2026-05-30 12:11:25 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:11:25 - app - INFO - Database tables initialized
+2026-05-30 12:11:25 - app - INFO - Redis connected successfully
+2026-05-30 12:11:25 - app - INFO - API v1 blueprints registered
+2026-05-30 12:11:25 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:11:25 - app - INFO - Database tables initialized
+2026-05-30 12:12:45 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:12:47 - app - INFO - Redis connected successfully
+2026-05-30 12:12:48 - app - INFO - API v1 blueprints registered
+2026-05-30 12:12:48 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:12:48 - app - INFO - Database tables initialized
+2026-05-30 12:12:49 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:12:51 - app - INFO - Redis connected successfully
+2026-05-30 12:12:51 - app - INFO - API v1 blueprints registered
+2026-05-30 12:12:51 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:12:51 - app - INFO - Database tables initialized
+2026-05-30 12:22:07 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:22:10 - app - INFO - Redis connected successfully
+2026-05-30 12:22:10 - app - INFO - API v1 blueprints registered
+2026-05-30 12:22:10 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:22:10 - app - INFO - Database tables initialized
+2026-05-30 12:22:11 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:22:13 - app - INFO - Redis connected successfully
+2026-05-30 12:22:13 - app - INFO - API v1 blueprints registered
+2026-05-30 12:22:13 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:22:13 - app - INFO - Database tables initialized
+2026-05-30 12:23:17 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:23:19 - app - INFO - Redis connected successfully
+2026-05-30 12:23:19 - app - INFO - API v1 blueprints registered
+2026-05-30 12:23:19 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:23:19 - app - INFO - Database tables initialized
+2026-05-30 12:23:39 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:23:41 - app - INFO - Redis connected successfully
+2026-05-30 12:23:41 - app - INFO - API v1 blueprints registered
+2026-05-30 12:23:41 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:23:41 - app - INFO - Database tables initialized
+2026-05-30 12:23:55 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:23:57 - app - INFO - Redis connected successfully
+2026-05-30 12:23:58 - app - INFO - API v1 blueprints registered
+2026-05-30 12:23:58 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:23:58 - app - INFO - Database tables initialized
+2026-05-30 12:23:59 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:24:01 - app - INFO - Redis connected successfully
+2026-05-30 12:24:01 - app - INFO - API v1 blueprints registered
+2026-05-30 12:24:01 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:24:01 - app - INFO - Database tables initialized
+2026-05-30 12:27:11 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:27:13 - app - INFO - Redis connected successfully
+2026-05-30 12:27:13 - app - INFO - API v1 blueprints registered
+2026-05-30 12:27:13 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:27:13 - app - INFO - Database tables initialized
+2026-05-30 12:27:33 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:27:35 - app - INFO - Redis connected successfully
+2026-05-30 12:27:35 - app - INFO - API v1 blueprints registered
+2026-05-30 12:27:35 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:27:35 - app - INFO - Database tables initialized
+2026-05-30 12:27:40 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:27:42 - app - INFO - Redis connected successfully
+2026-05-30 12:27:43 - app - INFO - API v1 blueprints registered
+2026-05-30 12:27:43 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:27:43 - app - INFO - Database tables initialized
+2026-05-30 12:27:52 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:27:54 - app - INFO - Redis connected successfully
+2026-05-30 12:27:54 - app - INFO - API v1 blueprints registered
+2026-05-30 12:27:54 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:27:54 - app - INFO - Database tables initialized
+2026-05-30 12:27:55 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:27:57 - app - INFO - Redis connected successfully
+2026-05-30 12:27:57 - app - INFO - API v1 blueprints registered
+2026-05-30 12:27:57 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:27:57 - app - INFO - Database tables initialized
+2026-05-30 12:28:37 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:28:39 - app - INFO - Redis connected successfully
+2026-05-30 12:28:39 - app - INFO - API v1 blueprints registered
+2026-05-30 12:28:39 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:29:25 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:29:27 - app - INFO - Redis connected successfully
+2026-05-30 12:29:28 - app - INFO - API v1 blueprints registered
+2026-05-30 12:29:28 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:29:28 - app - INFO - Error handlers registered
+2026-05-30 12:29:28 - app - INFO - Database tables initialized
+2026-05-30 12:29:29 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 12:29:31 - app - INFO - Redis connected successfully
+2026-05-30 12:29:31 - app - INFO - API v1 blueprints registered
+2026-05-30 12:29:31 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 12:29:31 - app - INFO - Error handlers registered
+2026-05-30 12:29:31 - app - INFO - Database tables initialized
+2026-05-30 15:32:09 - app - WARNING - 404 Not Found: http://localhost:5000/favicon.ico
+2026-05-30 15:32:55 - app - WARNING - 404 Not Found: http://localhost:5000/api
+2026-05-30 15:46:39 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 15:46:41 - app - INFO - Redis connected successfully
+2026-05-30 15:46:41 - app - INFO - API v1 blueprints registered
+2026-05-30 15:46:41 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 15:46:41 - app - INFO - Error handlers registered
+2026-05-30 15:46:41 - app - INFO - Database tables initialized
+2026-05-30 15:46:54 - app - INFO - Logging configured, level: DEBUG
+2026-05-30 15:46:56 - app - INFO - Redis connected successfully
+2026-05-30 15:46:56 - app - INFO - API v1 blueprints registered
+2026-05-30 15:46:56 - app - INFO - Swagger UI available at /api/docs
+2026-05-30 15:46:56 - app - INFO - Error handlers registered
+2026-05-30 15:46:56 - app - INFO - Database tables initialized
+2026-05-30 15:49:02 - app - WARNING - 404 Not Found: http://localhost:5000/api/admin/login
+2026-05-30 15:49:26 - app - WARNING - 404 Not Found: http://localhost:5000/api/news/banners
+2026-05-30 15:49:41 - app - WARNING - 404 Not Found: http://localhost:5000/api/news/banners
+2026-05-30 15:51:00 - app - WARNING - 404 Not Found: http://localhost:5000/api/news/banners
